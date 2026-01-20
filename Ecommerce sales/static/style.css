@@ -1,0 +1,4 @@
+body{font-family:Arial;padding:20px}
+.cards{display:flex;gap:20px}
+.cards div{background:#eee;padding:20px}
+canvas{width:600px;height:300px}
